@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Libre Caslon Text", Georgia, serif;
+  --font-sans: "Manrope", sans-serif;
+  
+  /* Sophisticated Dark Palette */
+  --color-forest-950: #0A0C0B; /* Deep sophisticated body background */
+  --color-forest-900: #121514; /* Navigation card/Sidebar background */
+  --color-forest-850: #161A18; /* Component/perspective card background */
+  --color-forest-800: #232826; /* Beautiful border / divider color */
+  --color-forest-700: #1A1D1B; /* Verdict card background */
+  
+  --color-charcoal-950: #0A0C0B;
+  --color-charcoal-900: #121514;
+  --color-charcoal-850: #161A18;
+  --color-charcoal-800: #232826;
+  --color-charcoal-700: #1A1D1B;
+  
+  --color-warm-gold: #8A9A5B;   /* Moss/Sage highlight color */
+  --color-warm-sand: #F5F2ED;   /* Warm off-white / linen primary text */
+  --color-muted-sand: #8E9290;  /* Subdued cool gray/green text */
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-forest-950);
+  color: var(--color-warm-sand);
+}
+
+.font-serif-heading {
+  font-family: var(--font-serif);
+}

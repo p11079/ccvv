@@ -1,0 +1,6 @@
+{
+  "name": "Council",
+  "description": "A private decision-support system to explore viewpoints, cancel out blind spots, and receive grounded guidance on personal and career dilemmas.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

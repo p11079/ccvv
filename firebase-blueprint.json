@@ -1,0 +1,79 @@
+{
+  "entities": {
+    "Decision": {
+      "title": "Decision",
+      "description": "Represents a user's decision dilemma and council's perspectives",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "user_id": {
+          "type": "string"
+        },
+        "question": {
+          "type": "string"
+        },
+        "category": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string"
+        },
+        "final_verdict": {
+          "type": "string"
+        },
+        "confidence": {
+          "type": "number"
+        },
+        "caution_note": {
+          "type": "string"
+        },
+        "clarifying_question": {
+          "type": "string"
+        },
+        "perspectives": {
+          "type": "array"
+        },
+        "feedback": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "id",
+        "user_id",
+        "question",
+        "category",
+        "created_at",
+        "final_verdict"
+      ]
+    },
+    "Settings": {
+      "title": "Settings",
+      "description": "User preferences and app settings",
+      "type": "object",
+      "properties": {
+        "userId": {
+          "type": "string"
+        },
+        "settings": {
+          "type": "object"
+        }
+      },
+      "required": [
+        "userId",
+        "settings"
+      ]
+    }
+  },
+  "firestore": {
+    "decisions/{decisionId}": {
+      "schema": "Decision",
+      "description": "User decisions"
+    },
+    "settings/{userId}": {
+      "schema": "Settings",
+      "description": "User app settings"
+    }
+  }
+}

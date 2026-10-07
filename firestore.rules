@@ -1,0 +1,18 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // The backend server accesses the Firestore instance in a trusted proxy model
+    match /decisions/{decisionId} {
+      allow read, write: if true;
+    }
+
+    match /settings/{userId} {
+      allow read, write: if true;
+    }
+  }
+}
